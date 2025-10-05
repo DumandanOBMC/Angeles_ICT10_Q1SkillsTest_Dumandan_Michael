@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Food Ordering System</title>
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background-color: #fff;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            background-color: #e4002b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            color: #e4002b;
+            border-bottom: 2px solid #e4002b;
+            display: inline-block;
+            padding-bottom: 4px;
+            margin-top: 30px;
+        }
+
+        .menu, .customer-details {
+            background-color: #fff;
+            border-radius: 12px;
+            margin: 30px auto;
+            padding: 25px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        input[type="checkbox"] {
+            accent-color: #e4002b;
+            margin-right: 10px;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #e4002b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+
+        #order_output1, #order_output2, #order_output3, #show {
+            background-color: #fff7f8;
+            border: 1px solid #ffd6da;
+            border-radius: 10px;
+            margin: 15px auto;
+            padding: 15px;
+            width: 80%;
+            max-width: 500px;
+            text-align: center
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Dumandans Kitchen</h1>
+
+    <div class="menu">
+        <h3>Menu:</h3><br>
+        <label><input type="checkbox" id="item1" value=79.99>Fried Chicken</label><br>
+        <label><input type="checkbox" id="item2" value=50>Roasted Chicken</label><br>
+        <label><input type="checkbox" id="item3" value=150>Chicken Teriyaki</label><br>
+        <label><input type="checkbox" id="item4" value=30>Chicken Pops</label><br>
+        <label><input type="checkbox" id="item5" value=20>Chicken Fingers</label><br>
+        <label><input type="checkbox" id="item6" value=20>Chicken Nuggets</label><br>
+        <label><input type="checkbox" id="item7" value=20>Grilled Chicken</label><br>
+        <label><input type="checkbox" id="item8" value=20>Chicken Adobo</label><br>
+    </div>
+
+    <div class="customer-details">
+        <h3>Customer Details:</h3><br>
+        <input type="text" id="customer" placeholder="Customer Name"><br>
+        <input type="text" id="address" placeholder="Address"><br>
+        <input type="text" id="contact_number" placeholder="Contact Number"><br>
+        <button type="submit" py-click="create_order" onclick="order()">Create Order</button>
+    </div>
+
+    <div id="order_output1"></div>
+    <div id="order_output2"></div>
+    <div id="order_output3"></div>
+    <div id="show"></div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
